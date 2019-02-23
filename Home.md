@@ -4,4 +4,6 @@ Dependencies:
 
 pip install timezonefinder
 
+pip install pytz
+
 pip install lbt-ladybug
